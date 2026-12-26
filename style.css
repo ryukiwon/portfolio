@@ -187,9 +187,9 @@ main { max-width: calc(var(--max) + var(--pad) * 2); margin: 0 auto; padding: 0 
 .js .awards .entry.is-leaving { opacity: 0; transform: translateY(-6px); transition-duration: .35s; transition-delay: 0s; }
 
 @media (max-width: 860px) {
-  .top { gap: 16px; flex-wrap: wrap; padding-block: 14px 12px; }
+  .top { gap: 16px; flex-wrap: wrap; padding-block: 14px 6px; }
   .brand span { display: none; }
-  .nav { order: 3; width: 100%; margin-left: 0; gap: 20px; overflow-x: auto; }
+  .nav { order: 3; width: 100%; margin-left: 0; gap: 20px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
   .mode { margin-left: auto; }
   .mode-label { display: none; }
   .about-grid { grid-template-columns: 1fr; gap: 40px; }
